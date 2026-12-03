@@ -1,0 +1,17 @@
+[project]
+name = "flake-locator"
+version = "0.2.0"
+requires-python = ">=3.14.8"
+dependencies = [
+    "imagecodecs>=2026.11.11",
+    "numpy>=2.5.5",
+    "opencv-python-headless>=5.1.0.95",
+    "pillow>=13.0.0",
+    "tifffile>=2026.11.26",
+    "tkinterdnd2>=0.7.0",
+]
+
+[dependency-groups]
+dev = [
+    "pyinstaller>=6.22.3",
+]
